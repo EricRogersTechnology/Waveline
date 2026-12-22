@@ -1,6 +1,6 @@
 # Waveline — Privacy Policy
 
-**Last updated: November 23, 2026**
+**Last updated: December 22, 2026**
 
 Waveline is an independent remote-control app for software-defined radio receivers, made by
 Eric Rogers Technology LLC. This policy explains what the app does and does not do with your
@@ -24,12 +24,26 @@ Your saved computers, memories (channels and banks), logbook, settings and recor
 stored **on your device**. So are your favorite and recent **internet radio stations**, which are
 included in your backups.
 
+Passwords for your radios are kept in Apple's Keychain on your device.
+
 If you're signed in to iCloud and it's on for Waveline, some of these also sync through **your own
 private iCloud** (iCloud Key-Value Storage), with Waveline Plus: your **memories** and your **Ham Clock
 settings** on iPhone, iPad, Mac and Apple TV, and your **logbook** on iPhone, iPad and Mac. Ham Clock
 settings include the callsign, home grid square and DX grid square you entered. A logbook entry can
 include callsigns, grid squares and notes you typed. Your **appearance settings** (such as light, dark or Night,
-and your colors) also sync on all of these devices unless you turn off Sync with iCloud in Appearance settings. This uses your Apple Account and Apple's infrastructure, and is governed by
+and your colors) also sync on all of these devices unless you turn off Sync with iCloud in Appearance settings. Your
+**Quick Tune sets** sync with Waveline Plus too.
+
+These also use your own iCloud:
+
+- **Sync My Radios** (off until you turn it on): your saved receivers, transceivers and hotspot address. Their
+  passwords go in iCloud Keychain, which Apple encrypts end to end.
+- **Emergency center** (off until you turn it on): your plan, contacts, places, messages and logs.
+- **Internet radio**: your favorite stations and the station icons you chose, unless you turn it off.
+- **My Map** and **Radio Messenger**: your pins and your message conversations, with Waveline Plus.
+- **Recordings and library files**, if you choose iCloud Drive as the place to save them.
+
+This uses your Apple Account and Apple's infrastructure, and is governed by
 [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The developer has no access
 to it.
 
@@ -44,9 +58,26 @@ somewhere else, that happens through Apple's services or the app you choose.
 - **Find on This Network** (only when you tap it) checks the addresses on your local network
   for SDRconnect, and lists radio receivers that announce themselves with Bonjour. Nothing
   leaves your local network.
-- **Apple iCloud**, if turned on, to sync your memories, Ham Clock settings, logbook and appearance as described above.
+- **Waveline Bridge, a transceiver, an RTL-SDR or a hotspot you set up**, at the address you enter or pick, to
+  control it and play its audio. These connections aren't encrypted either, so use them on your own network or
+  over a private VPN.
+- **Bluetooth radios you choose** (a TNC or a Meshtastic node), to send and receive messages.
+- **Apple iCloud**, if turned on, to sync the items described above.
 - **Apple's App Store**, to show and handle purchases and to check whether you have Waveline Plus.
   Apple processes payments. The developer never sees your payment details.
+- **Radio Messenger** over APRS-IS, if you turn it on: your call sign and the messages you send go to the public
+  APRS network. **APRS messages are not private.** Anyone can read them, and websites keep and show them.
+- **PSK Reporter** (off until you turn it on): your call sign, grid square and the stations you decode are sent to
+  pskreporter.info, which shows them on a public map.
+- **Digital voice reflectors** you connect to receive the call sign or listener ID you entered, and your IP address.
+- **Call sign lookup**: the call sign you look up is sent to callook.info.
+- **Weather** from the National Weather Service (weather.gov): the forecast and alerts for your home area, or for a
+  station you log. The location is rounded to about a kilometer before it's sent.
+- **Internet Radio ▸ Nearby**, only when you tap it: your area, to about 10 km, is sent to the Radio Browser
+  directory to find stations near you.
+- **Maps**: map pictures come from Apple, the US Geological Survey and OpenFreeMap. Those services can tell which
+  area you're viewing or saving for offline use.
+- **News**: feeds and articles load from the sites you follow.
 - **Public information**, when a feature that uses it is on screen or needs refreshing. These
   are plain downloads. Nothing about you is sent except what any web request carries (such as
   your device's IP address):
@@ -56,6 +87,7 @@ somewhere else, that happens through Apple's services or the app you choose.
   - **The shortwave schedule** from eibispace.de, for What's On, HamClock, new logbook entries
     and the station name shown when you tune below 30 MHz. That site's secure (HTTPS) certificate
     isn't kept current, so this one public file is fetched over plain HTTP.
+  - **Open shelters** from FEMA and the **US call sign list** from the FCC, if you download them.
   - **Satellite orbits** from celestrak.org, for Satellites and HamClock.
   - **Parks on the Air spots** from pota.app, for Spots.
   - **How-To Videos** loads its list and preview pictures from YouTube (youtube.com and
@@ -79,9 +111,11 @@ or to any analytics service.
 
 ## Location
 
-**Satellites** and HamClock's **grid square lookup** can use your location, only if you ask
-and allow it, to work out satellite passes or your grid square. You can type a grid square
-instead. Waveline doesn't send your location anywhere. A home grid you save in HamClock is kept
+Waveline uses your location only if you allow it: to work out satellite passes, to find your grid square, to
+notice when you've travelled so it can offer local channels, and for Nearby in Internet Radio. You can type a
+grid square instead. Your location is never sent to the developer. An approximate area is sent only for
+**Weather** and **Nearby**, as described above. If you turn on PSK Reporter, your grid square is published there. If you
+choose to send a position by APRS, it is public. A home grid you save in HamClock is kept
 with your settings, so it syncs through your iCloud as described above, it's in backups that include
 HamClock, and it can appear in logbook files you export.
 
@@ -89,8 +123,9 @@ HamClock, and it can appear in logbook files you export.
 
 Scheduled recordings and decoded pictures stay on your device unless you share or save them
 elsewhere. A backup file can contain your memories, saved computers, logbook, study progress,
-recording schedules and settings. Backups and exported files go only where you choose to put
-them.
+recording schedules and settings. Radio passwords are never in a backup. A full
+backup does hold personal details and the connection settings for your radios and Waveline Bridge, so to give one to
+someone else, make it with **For Sharing**. Backups and exported files go only where you choose to put them.
 
 ## Live Transcript and speech recognition
 
@@ -102,10 +137,14 @@ without on-device support, the audio is processed by Apple's speech service unde
 
 ## Microphone
 
-The **CW Decoder** can listen through your microphone, only when you choose **Microphone** and
-allow it, to decode Morse from a radio near you. The sound is processed on your device, is
-never recorded or sent anywhere, and stops when you switch the decoder off or leave Waveline.
-No other feature uses the microphone.
+Waveline uses the microphone only when you choose one of these and allow it:
+
+- The **CW Decoder**, set to Microphone, and Radio Messenger's **Audio Modem** listen for Morse or packet tones from
+  a radio near you. The sound is processed on your device and isn't recorded or sent anywhere.
+- **Rig Control** sends your voice to your own transceiver through your Waveline Bridge while you hold to talk. What
+  you transmit on the air is public.
+- **Waveline Bridge** on the Mac takes your transceiver's audio from its sound card and sends it to the devices
+  you've paired. It isn't recorded.
 
 ## Apple Watch
 
