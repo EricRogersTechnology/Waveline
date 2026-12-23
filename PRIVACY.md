@@ -73,6 +73,9 @@ somewhere else, that happens through Apple's services or the app you choose.
 - **Call sign lookup**: the call sign you look up is sent to callook.info.
 - **Weather** from the National Weather Service (weather.gov): the forecast and alerts for your home area, or for a
   station you log. The location is rounded to about a kilometer before it's sent.
+- **Open Shelters** in the Emergency center, when you open or refresh it: the home location you saved there is sent to
+  FEMA to find shelters near you. It can be precise. If you haven't saved one, the center of your home grid square is
+  sent instead.
 - **Internet Radio ▸ Nearby**, only when you tap it: your area, to about 10 km, is sent to the Radio Browser
   directory to find stations near you.
 - **Maps**: map pictures come from Apple, the US Geological Survey and OpenFreeMap. Those services can tell which
@@ -87,7 +90,7 @@ somewhere else, that happens through Apple's services or the app you choose.
   - **The shortwave schedule** from eibispace.de, for What's On, HamClock, new logbook entries
     and the station name shown when you tune below 30 MHz. That site's secure (HTTPS) certificate
     isn't kept current, so this one public file is fetched over plain HTTP.
-  - **Open shelters** from FEMA and the **US call sign list** from the FCC, if you download them.
+  - The **US call sign list** from the FCC, if you download it.
   - **Satellite orbits** from celestrak.org, for Satellites and HamClock.
   - **Parks on the Air spots** from pota.app, for Spots.
   - **How-To Videos** loads its list and preview pictures from YouTube (youtube.com and
@@ -113,8 +116,8 @@ or to any analytics service.
 
 Waveline uses your location only if you allow it: to work out satellite passes, to find your grid square, to
 notice when you've travelled so it can offer local channels, and for Nearby in Internet Radio. You can type a
-grid square instead. Your location is never sent to the developer. An approximate area is sent only for
-**Weather** and **Nearby**, as described above. If you turn on PSK Reporter, your grid square is published there. If you
+grid square instead. Your location is never sent to the developer. An approximate area is sent for
+**Weather** and **Nearby**, and your saved home location is sent for **Open Shelters**, as described above. If you turn on PSK Reporter, your grid square is published there. If you
 choose to send a position by APRS, it is public. A home grid you save in HamClock is kept
 with your settings, so it syncs through your iCloud as described above, it's in backups that include
 HamClock, and it can appear in logbook files you export.
