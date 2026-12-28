@@ -1,6 +1,6 @@
 # Waveline — Privacy Policy
 
-**Last updated: December 22, 2026**
+**Last updated: December 27, 2026**
 
 Waveline is an independent remote-control app for software-defined radio receivers, made by
 Eric Rogers Technology LLC. This policy explains what the app does and does not do with your
@@ -36,7 +36,8 @@ and your colors) also sync on all of these devices unless you turn off Sync with
 
 These also use your own iCloud:
 
-- **Sync My Radios** (off until you turn it on): your saved receivers, transceivers and hotspot address. Their
+- **Sync My Radios** (from version 2027.01.15, on with Waveline Plus unless you turn it off; in earlier versions, off
+  until you turn it on): your saved receivers, transceivers and hotspot address. Their
   passwords go in iCloud Keychain, which Apple encrypts end to end.
 - **Emergency center** (off until you turn it on): your plan, contacts, places, messages and logs.
 - **Internet radio**: your favorite stations and the station icons you chose, unless you turn it off.
@@ -59,8 +60,8 @@ somewhere else, that happens through Apple's services or the app you choose.
   for SDRconnect, and lists radio receivers that announce themselves with Bonjour. Nothing
   leaves your local network.
 - **Waveline Bridge, a transceiver, an RTL-SDR or a hotspot you set up**, at the address you enter or pick, to
-  control it and play its audio. These connections aren't encrypted either, so use them on your own network or
-  over a private VPN.
+  control it and play its audio. From version 2027.01.15, the connection to Waveline Bridge is encrypted. The others,
+  and the Bridge in earlier versions, aren't, so use them on your own network or over a private VPN.
 - **Bluetooth radios you choose** (a TNC or a Meshtastic node), to send and receive messages.
 - **Apple iCloud**, if turned on, to sync the items described above.
 - **Apple's App Store**, to show and handle purchases and to check whether you have Waveline Plus.
@@ -74,12 +75,16 @@ somewhere else, that happens through Apple's services or the app you choose.
 - **Weather** from the National Weather Service (weather.gov): the forecast and alerts for your home area, or for a
   station you log. The location is rounded to about a kilometer before it's sent.
 - **Open Shelters** in the Emergency center, when you open or refresh it: the home location you saved there is sent to
-  FEMA to find shelters near you. It can be precise. If you haven't saved one, the center of your home grid square is
+  FEMA to find shelters near you. From version 2027.01.15 it's rounded to about a
+  kilometer first; earlier versions can send it precisely. If you haven't saved one, the center of your home grid square is
   sent instead.
 - **Internet Radio ▸ Nearby**, only when you tap it: your area, to about 10 km, is sent to the Radio Browser
   directory to find stations near you.
 - **Maps**: map pictures come from Apple, the US Geological Survey and OpenFreeMap. Those services can tell which
   area you're viewing or saving for offline use.
+- **Weather layers on My Map** (from version 2027.01.15), when you turn them on: radar, clouds and weather alerts come
+  from NOAA, Environment and Climate Change Canada, EUMETNET, MeteoAlarm and the Japan Meteorological Agency. Some of
+  them can tell which area of the map you're viewing.
 - **News**: feeds and articles load from the sites you follow.
 - **Public information**, when a feature that uses it is on screen or needs refreshing. These
   are plain downloads. Nothing about you is sent except what any web request carries (such as
@@ -91,6 +96,7 @@ somewhere else, that happens through Apple's services or the app you choose.
     and the station name shown when you tune below 30 MHz. That site's secure (HTTPS) certificate
     isn't kept current, so this one public file is fetched over plain HTTP.
   - The **US call sign list** from the FCC, if you download it.
+  - **Repeaters** (from version 2027.01.15) from hearham.com. The whole list is downloaded, so your location isn't sent.
   - **Satellite orbits** from celestrak.org, for Satellites and HamClock.
   - **Parks on the Air spots** from pota.app, for Spots.
   - **How-To Videos** loads its list and preview pictures from YouTube (youtube.com and
