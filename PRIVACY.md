@@ -42,6 +42,8 @@ These also use your own iCloud:
   passwords go in iCloud Keychain, which Apple encrypts end to end.
 - **Emergency center** (off until you turn it on): your plan, contacts, places, messages and logs.
 - **Internet radio**: your favorite stations and the station icons you chose, unless you turn it off.
+- **Alerts and Settings** (from version 2027.01.15, on with Waveline Plus unless you turn it off): what you want to be
+  alerted about, such as call signs, and your choices for Auto Log, PSK Reporter, units and how banks are sorted.
 - **My Map** and **Radio Messenger**: your pins and your message conversations, with Waveline Plus.
 - **Recordings and library files**, if you choose iCloud Drive as the place to save them.
 
@@ -63,6 +65,13 @@ somewhere else, that happens through Apple's services or the app you choose.
 - **Waveline Bridge, a transceiver, an RTL-SDR or a hotspot you set up**, at the address you enter or pick, to
   control it and play its audio. From version 2027.01.15, the connection to Waveline Bridge is encrypted. The others,
   and the Bridge in earlier versions, aren't, so use them on your own network or over a private VPN.
+- **Live Decoding on My Devices** (from version 2027.01.15, on with Waveline Plus unless you turn it off): while one of
+  your devices decodes, your others on the same network can show that device's name, the frequency, the
+  decoded messages and the Decoding Report. With Take Over, one device can ask another to let go of the receiver. The
+  connection is encrypted with a key kept in your own iCloud, so only your devices can connect, and it stays on your
+  local network.
+- **Low-Data Relay** on the Mac (from version 2027.01.15, off until you turn it on) passes SDRconnect's sound and controls on to Waveline on your
+  other devices. This connection isn't encrypted, so use it on your own network or over a private VPN.
 - **Bluetooth radios you choose** (a TNC or a Meshtastic node), to send and receive messages.
 - **Apple iCloud**, if turned on, to sync the items described above.
 - **Apple's App Store**, to show and handle purchases and to check whether you have Waveline Plus.
