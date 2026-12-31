@@ -1,6 +1,6 @@
 # Waveline — Privacy Policy
 
-**Last updated: December 27, 2026**
+**Last updated: December 31, 2026**
 
 Waveline is an independent remote-control app for software-defined radio receivers, made by
 Eric Rogers Technology LLC. This policy explains what the app does and does not do with your
@@ -24,7 +24,8 @@ Your saved computers, memories (channels and banks), logbook, settings and recor
 stored **on your device**. So are your favorite and recent **internet radio stations**, which are
 included in your backups.
 
-Passwords for your radios are kept in Apple's Keychain on your device.
+Passwords for your radios are kept in Apple's Keychain on your device. From version 2027.01.15, so are Waveline Bridge
+pairing codes.
 
 If you're signed in to iCloud and it's on for Waveline, some of these also sync through **your own
 private iCloud** (iCloud Key-Value Storage), with Waveline Plus: your **memories** and your **Ham Clock
@@ -132,7 +133,8 @@ HamClock, and it can appear in logbook files you export.
 
 Scheduled recordings and decoded pictures stay on your device unless you share or save them
 elsewhere. A backup file can contain your memories, saved computers, logbook, study progress,
-recording schedules and settings. Radio passwords are never in a backup. A full
+recording schedules and settings. Radio passwords are never in a backup. From version
+2027.01.15, neither are Waveline Bridge pairing codes; a full backup made with an earlier version can include them. A full
 backup does hold personal details and the connection settings for your radios and Waveline Bridge, so to give one to
 someone else, make it with **For Sharing**. Backups and exported files go only where you choose to put them.
 
